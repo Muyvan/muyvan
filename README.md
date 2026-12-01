@@ -1,4 +1,4 @@
-## Hi there, I'm Yvan Valery Mugisha 👋
+## Hi there 👋, I'm Yvan Valery Mugisha. 
 
 <div align="center">
   <!--  You can customize the typing text in the "lines=" section of the URL below -->
